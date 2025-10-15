@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+/* this is the header css */
+
+header h1 {
+    font-size: 70px;
+    background-color: rgb(224, 241, 247);
+    text-align: center;
+}
+span {
+    color: rgb(79, 161, 189);
+}
+
+/* ths is the nav css */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+        
+}
+
+nav h2 {
+    width: 750px;
+    text-align: center;
+    padding: 6px;
+    border-radius: 20px;
+    background-color: rgb(156, 205, 221);
+    box-shadow: 0 0 1px 4px rgb(207, 226, 233);
+}
+nav h2:hover {
+
+    border-bottom:2px solid blue;
+}
+/* search side  */
+
+.search1 {
+    text-align: center;
+    margin-top: 20px;
+    
+
+
+}
+.search1 button {
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    padding: 6px;
+    border: none;
+    border-radius:10px ;
+    height: 40px;
+    padding: 6px;
+    border: none;
+    border-radius: 20px;
+    font-size: 20px;
+    cursor: pointer;
+
+
+
+
+}
+
+
+.search1 input {
+    background-color: rgb(235, 237, 238);
+    width: 600px;
+    cursor: pointer;
+    height: 40px;
+    padding: 6px;
+    border: none;
+    border-radius: 28px;
+
+}
+
+:placeholder-shown {
+    font-size: 20px;
+    text-align: center;
+}
+
+
+.per1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 2px solid blue;
+    border-radius: 9px;
+    
+}
+
+.adder {
+    z-index: 100;
+    width: 700px;
+    height: auto;
+    box-shadow: 0 0 18px 1px rgb(228, 225, 225);
+    margin: 0 auto;
+    margin-top: 30px;
+    border-radius: 20px;
+    padding: 20px;
+}
+.adder a {
+    position: relative;
+    right: -600px;
+    padding: 10px;
+    
+}
+
